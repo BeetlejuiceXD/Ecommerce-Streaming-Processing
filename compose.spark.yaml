@@ -1,0 +1,55 @@
+services:
+  spark:
+    image: ecommerce-streaming-spark:local
+    build:
+      context: .
+      dockerfile: spark/Dockerfile
+    entrypoint: ["/opt/spark/bin/spark-submit"]
+    command:
+      - --master
+      - local[2]
+      - --conf
+      - spark.jars.ivy=/tmp/.ivy2
+      - --packages
+      - org.apache.spark:spark-sql-kafka-0-10_2.13:4.1.3,org.postgresql:postgresql:42.7.14
+      - /app/consumer.py
+    environment:
+      JDBC_DB_HOST: trama-postgres-final
+      JDBC_DB_PORT: "5432"
+      JDBC_DB_NAME: trama_commerce_final
+      JDBC_DB_USER: trama_final_user
+      JDBC_DB_PASSWORD: ${APP_DB_PASSWORD:?Missing APP_DB_PASSWORD}
+      JDBC_KAFKA_BROKER: kafka:9093
+      JDBC_KAFKA_TOPIC: trama-commerce-final-events
+      JDBC_STARTING_OFFSETS: '{"trama-commerce-final-events":{"0":0}}'
+      JDBC_ALLOW_FINAL_DEMO: I_ACCEPT_NEW_DATABASE_WRITES
+      JDBC_STREAM_NAMESPACE: ecommerce-portfolio-v1
+      JDBC_CHECKPOINT_ROOT: /checkpoints-final-v1
+      JDBC_SPARK_MASTER: local[2]
+      HOME: /tmp
+    volumes:
+      - spark_checkpoints:/checkpoints-final-v1
+      - spark_ivy:/tmp/.ivy2
+    networks:
+      - portfolio
+    depends_on:
+      postgres:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+      kafka-init:
+        condition: service_completed_successfully
+      spark-init:
+        condition: service_completed_successfully
+
+  spark-init:
+    image: alpine:3.22
+    user: root
+    command: ["sh", "-c", "chown -R 185:0 /checkpoints-final-v1 /tmp/.ivy2"]
+    volumes:
+      - spark_checkpoints:/checkpoints-final-v1
+      - spark_ivy:/tmp/.ivy2
+
+volumes:
+  spark_checkpoints:
+  spark_ivy:

@@ -6,9 +6,9 @@ A self-contained ecommerce event pipeline and dashboard. FastAPI sends customer 
 
 This project demonstrates event ingestion, five-minute window aggregation, transactional JDBC consolidation, replay-safe processing, and a live analytics interface. The API acknowledges an event when Kafka accepts it. The dashboard marks it processed only when its ID appears in PostgreSQL. A separate database, topic, and checkpoint volume isolate this demo from the earlier course environment.
 
-## Video walkthrough
+## Video
 
-> Video coming soon. Add a walkthrough link showing Real mode, event ingestion, and persisted dashboard metrics.
+![Trama Commerce Lab Demo](docs/demo/trama-demo.gif)
 
 ## Install and run
 

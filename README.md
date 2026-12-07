@@ -9,7 +9,7 @@ This project demonstrates event ingestion, five-minute window aggregation, trans
 ## Video
 
 
-
+https://github.com/user-attachments/assets/e6622494-cefc-4f6c-865f-a1ee74c3bcee
 
 
 ## Install and run

@@ -8,7 +8,9 @@ This project demonstrates event ingestion, five-minute window aggregation, trans
 
 ## Video
 
-![Trama Commerce Lab Demo](docs/demo/trama-demo.gif)
+
+
+
 
 ## Install and run
 

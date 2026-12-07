@@ -38,15 +38,7 @@ The topic is created automatically. PostgreSQL initializes its schema when its d
 
 ## Architecture
 
-```text
-React (Demo / Real) ── POST ──> FastAPI ──> Kafka topic
-         │                                   │
-         │                                   ▼
-         │                            Spark Structured Streaming
-         │                                   │ Spark JDBC microbatches
-         │                                   ▼
-         └── GET <──── FastAPI <──── PostgreSQL events + 5-minute windows
-```
+![E-commerce Streaming Architecture](docs/architecture/trama_architecture.gif)
 
 `consumer.py` runs two streaming queries: validated events and five-minute category windows with a ten-minute watermark. `jdbc_sink.py` writes each microbatch through Spark JDBC into staging tables, then uses PostgreSQL transactions to merge rows and record batch digests. Event IDs and the batch ledger make retries safe. API GET routes read PostgreSQL; Kafka receipts alone never count as processed.
 

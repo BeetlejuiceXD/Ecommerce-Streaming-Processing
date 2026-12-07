@@ -1,0 +1,168 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="trama-architecture" name="Streaming Architecture">
+    <mxGraphModel dx="2096" dy="1304" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="background" parent="1" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="815" width="1552" x="24" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="heading" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=32;fontStyle=1;fontColor=#173047;" value="E-commerce Streaming Architecture" vertex="1">
+          <mxGeometry height="54" width="1000" x="80" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=17;fontColor=#728698;" value="Trama Commerce Lab  ·  Event-driven analytics pipeline" vertex="1">
+          <mxGeometry height="33" width="850" x="80" y="103" as="geometry" />
+        </mxCell>
+        <mxCell id="card_py" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EAF3FC;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="130" width="235" x="80" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_py" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cpath%20fill%3D%22%233776AB%22%20d%3D%22M50%207C18%207%2019%2025%2019%2025v18h32v6H8S0%2050%200%2068s8%2025%2025%2025h15V74c0-12%2010-21%2022-21h17V27C79%2014%2068%207%2050%207ZM33%2020a5%205%200%201%201%200%2010%205%205%200%200%201%200-10Z%22%2F%3E%3Cpath%20fill%3D%22%23FFD43B%22%20d%3D%22M50%2093c32%200%2031-18%2031-18V57H49v-6h43s8-1%208-19S92%207%2075%207H60v19c0%2012-10%2021-22%2021H21v26c0%2013%2011%2020%2029%2020Zm17-13a5%205%200%201%201%200-10%205%205%200%200%201%200%2010Z%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="173.5" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="title_py" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontStyle=1;fontSize=19;fontColor=#173047;" value="Python Producer" vertex="1">
+          <mxGeometry height="27" width="219" x="88" y="241" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_py" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#607487;" value="Synthetic events" vertex="1">
+          <mxGeometry height="25" width="219" x="88" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="card_store" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E7F8FC;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="130" width="235" x="80" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_store" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%232EAED0%22%20stroke-width%3D%224.2%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2250%22%20rx%3D%2244%22%20ry%3D%2216%22%2F%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2250%22%20rx%3D%2244%22%20ry%3D%2216%22%20transform%3D%22rotate%2860%2050%2050%29%22%2F%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2250%22%20rx%3D%2244%22%20ry%3D%2216%22%20transform%3D%22rotate%28120%2050%2050%29%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%227%22%20fill%3D%22%232EAED0%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="173.5" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="title_store" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontStyle=1;fontSize=19;fontColor=#173047;" value="React Storefront" vertex="1">
+          <mxGeometry height="27" width="219" x="88" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_store" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#607487;" value="User interactions" vertex="1">
+          <mxGeometry height="25" width="219" x="88" y="451" as="geometry" />
+        </mxCell>
+        <mxCell id="card_ingest" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E7F7F1;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="130" width="190" x="375" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_ingest" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2245%22%20fill%3D%22%2305998D%22%2F%3E%3Cpath%20d%3D%22M59%2015%2027%2059h21l-9%2026%2034-46H52Z%22%20fill%3D%22white%22%2F%3E%3Cpath%20d%3D%22M50%2022%2034%2052h23L44%2073l22-32H47Z%22%20fill%3D%22%23D4F7EE%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="446" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="title_ingest" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontStyle=1;fontSize=19;fontColor=#173047;" value="FastAPI" vertex="1">
+          <mxGeometry height="27" width="174" x="383" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_ingest" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#607487;" value="Event publishing" vertex="1">
+          <mxGeometry height="25" width="174" x="383" y="451" as="geometry" />
+        </mxCell>
+        <mxCell id="card_kafka" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#F0F5FA;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="170" width="220" x="625" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_kafka" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23333D48%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M32%2022v56M32%2036%2067%2018M32%2052l37-3M32%2067l34%2017%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%232D3742%22%20stroke%3D%22white%22%20stroke-width%3D%223%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2218%22%20r%3D%2211%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2250%22%20r%3D%2211%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2281%22%20r%3D%2211%22%2F%3E%3Ccircle%20cx%3D%2269%22%20cy%3D%2216%22%20r%3D%2211%22%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2249%22%20r%3D%2211%22%2F%3E%3Ccircle%20cx%3D%2268%22%20cy%3D%2284%22%20r%3D%2211%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="61" width="61" x="704.5" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="title_kafka" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontStyle=1;fontSize=19;fontColor=#173047;" value="Apache Kafka" vertex="1">
+          <mxGeometry height="27" width="204" x="633" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_kafka" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#607487;" value="Event topic / broker" vertex="1">
+          <mxGeometry height="25" width="204" x="633" y="369" as="geometry" />
+        </mxCell>
+        <mxCell id="card_spark" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFF5E9;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="170" width="220" x="910" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_spark" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cpath%20d%3D%22m53%204%206%2033%2034%203-30%2014%209%2036-25-25-28%2023%2012-34-27-15%2034-1Z%22%20fill%3D%22%23F49B29%22%2F%3E%3Cpath%20d%3D%22m52%2021%204%2023%2022%202-21%208%206%2022-15-15-17%2014%208-21-17-10%2021%201Z%22%20fill%3D%22%23FFD080%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="61" width="61" x="989.5" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="title_spark" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontStyle=1;fontSize=19;fontColor=#173047;" value="Apache Spark" vertex="1">
+          <mxGeometry height="27" width="204" x="918" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_spark" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#607487;" value="Streaming processing" vertex="1">
+          <mxGeometry height="25" width="204" x="918" y="369" as="geometry" />
+        </mxCell>
+        <mxCell id="card_db" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#EAF3FC;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="170" width="220" x="1195" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_db" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cpath%20d%3D%22M22%2020c-5-12%208-16%2019-14%208-7%2022-5%2028%202%2014-3%2021%206%2019%2018l-5%2027c-1%207-8%209-13%205l-4-5-2%2024c0%2012-8%2018-14%2015-4-2-4-7-2-12l5-15-11%203c-2%2011-6%2018-14%2017-10-1-10-12-8-19L16%2039c-2-10%200-16%206-19Z%22%20fill%3D%22%23336791%22%20stroke%3D%22%231E466A%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M32%2045c11-1%2013%2010%2015%2015l18-5-2%2022c-1%206-3%208-8%207l3-18-19%205-5-21Z%22%20fill%3D%22%23E4F2FB%22%2F%3E%3Ccircle%20cx%3D%2234%22%20cy%3D%2231%22%20r%3D%223.5%22%20fill%3D%22white%22%2F%3E%3Ccircle%20cx%3D%2269%22%20cy%3D%2229%22%20r%3D%223.5%22%20fill%3D%22white%22%2F%3E%3Cpath%20d%3D%22M46%2015c9-4%2017-4%2023%203%22%20stroke%3D%22white%22%20stroke-width%3D%223%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="61" width="61" x="1274.5" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="title_db" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontStyle=1;fontSize=19;fontColor=#173047;" value="PostgreSQL" vertex="1">
+          <mxGeometry height="27" width="204" x="1203" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_db" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#607487;" value="Events + windows" vertex="1">
+          <mxGeometry height="25" width="204" x="1203" y="369" as="geometry" />
+        </mxCell>
+        <mxCell id="card_read" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E7F7F1;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="125" width="220" x="1195" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_read" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2245%22%20fill%3D%22%2305998D%22%2F%3E%3Cpath%20d%3D%22M59%2015%2027%2059h21l-9%2026%2034-46H52Z%22%20fill%3D%22white%22%2F%3E%3Cpath%20d%3D%22M50%2022%2034%2052h23L44%2073l22-32H47Z%22%20fill%3D%22%23D4F7EE%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="1281" y="569" as="geometry" />
+        </mxCell>
+        <mxCell id="title_read" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontStyle=1;fontSize=19;fontColor=#173047;" value="FastAPI" vertex="1">
+          <mxGeometry height="27" width="204" x="1203" y="621" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_read" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#607487;" value="Analytics API" vertex="1">
+          <mxGeometry height="25" width="204" x="1203" y="646" as="geometry" />
+        </mxCell>
+        <mxCell id="card_dash" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E7F8FC;strokeColor=#D5E1E9;strokeWidth=1.5;shadow=1;" value="" vertex="1">
+          <mxGeometry height="125" width="270" x="855" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="logo_dash" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%232EAED0%22%20stroke-width%3D%224.2%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2250%22%20rx%3D%2244%22%20ry%3D%2216%22%2F%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2250%22%20rx%3D%2244%22%20ry%3D%2216%22%20transform%3D%22rotate%2860%2050%2050%29%22%2F%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2250%22%20rx%3D%2244%22%20ry%3D%2216%22%20transform%3D%22rotate%28120%2050%2050%29%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%227%22%20fill%3D%22%232EAED0%22%2F%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="966" y="569" as="geometry" />
+        </mxCell>
+        <mxCell id="title_dash" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontStyle=1;fontSize=19;fontColor=#173047;" value="React Dashboard" vertex="1">
+          <mxGeometry height="27" width="254" x="863" y="621" as="geometry" />
+        </mxCell>
+        <mxCell id="sub_dash" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;fontColor=#607487;" value="Real-time analytics" vertex="1">
+          <mxGeometry height="25" width="254" x="863" y="646" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" edge="1" parent="1" source="card_py" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;flowAnimation=1;" target="card_kafka" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="505" y="240" />
+              <mxPoint x="505" y="315" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="card_store" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;flowAnimation=1;" target="card_ingest" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="card_ingest" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;flowAnimation=1;" target="card_kafka" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="592" y="425" />
+              <mxPoint x="592" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="card_kafka" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;flowAnimation=1;" target="card_spark" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="card_spark" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;flowAnimation=1;" target="card_db" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" source="card_db" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;flowAnimation=1;" target="card_read" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="1" source="card_read" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#9BB0C1;strokeWidth=3;flowAnimation=1;" target="card_dash" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="docker_bg" parent="1" style="rounded=1;arcSize=20;fillColor=#F1F6FA;strokeColor=#DDE8F0;" value="" vertex="1">
+          <mxGeometry height="71" width="1435" x="80" y="722" as="geometry" />
+        </mxCell>
+        <mxCell id="docker_logo" parent="1" style="shape=image;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Cg%20fill%3D%22%232496ED%22%3E%3Cpath%20d%3D%22M13%2049h13v12H13zm15%200h13v12H28zm15%200h13v12H43zm15%200h13v12H58zM28%2035h13v12H28zm15%200h13v12H43zm15%200h13v12H58zM43%2021h13v12H43z%22%2F%3E%3Cpath%20d%3D%22M5%2064h70c13%200%2018-6%2020-12-7%200-11-3-14-8-5%203-7%208-7%2013H5c0%2024%2015%2035%2038%2035%2023%200%2038-13%2043-26-24%208-47%2010-81-2Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="50" width="50" x="110" y="731" as="geometry" />
+        </mxCell>
+        <mxCell id="docker_title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#173047;" value="Docker Compose" vertex="1">
+          <mxGeometry height="28" width="270" x="180" y="731" as="geometry" />
+        </mxCell>
+        <mxCell id="docker_note" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#617A8A;" value="Isolated services · Reproducible local environment · Persistent database and Spark checkpoints" vertex="1">
+          <mxGeometry height="26" width="1000" x="180" y="754" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
